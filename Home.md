@@ -1,1 +1,6 @@
-Welcome to the MVCLite wiki!
+# MVCLite official documentation
+
+It's time to say **Hello, MVCLite**!
+
+**MVCLite** is a client-side PHP framework whose watchwords are **lightness**, 
+**ease of use** and **security**.
